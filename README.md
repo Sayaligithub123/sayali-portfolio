@@ -1,97 +1,172 @@
-# Sayali Kshirsagar — Developer Portfolio
 
-A React + Vite single-page portfolio with a premium dark tech aesthetic, animated sections, project detail modals, and optional GitHub public repository loading.
+# Sayali Kshirsagar | Developer Portfolio
 
-## Run locally
+Welcome to my personal portfolio! This website showcases my technical skills, projects, internship experience, achievements, and certifications as a Computer Science Engineering student and Full-Stack Developer.
+
+## 🌐 Live Portfolio
+
+[Visit My Portfolio](https://Sayaligithub123.github.io/sayali-portfolio/)
+
+## 👩‍💻 About Me
+
+I am a Computer Science Engineering student passionate about software development, full-stack development, mobile application development, and emerging technologies.
+
+I enjoy building practical applications, solving problems, participating in hackathons, and continuously learning new technologies.
+
+## 🛠️ Technical Skills
+
+- **Programming Languages:** Java, Python, C, C++, JavaScript, SQL
+- **Frontend:** HTML, CSS, React.js, Bootstrap
+- **Backend:** Node.js, Express.js, Flask, PHP
+- **Mobile Development:** Flutter, Dart
+- **Databases:** MySQL, MongoDB
+- **Tools:** Git, GitHub, VS Code, Android Studio, Postman
+- **Concepts:** REST APIs, Authentication, Authorization, API Integration, DSA
+
+## 💼 Internship Experience
+
+### Star Maven Digital — Full-Stack Developer Intern
+**January 2026 – May 2026 | Remote, Pune**
+
+- Developed cross-platform applications using Flutter and React.js.
+- Built REST APIs using Node.js, Express.js, and MongoDB.
+- Implemented authentication and role-based authorization.
+- Worked on application features, messaging functionality, and deployment.
+- Collaborated with the development team using Agile practices and Trello.
+
+### e-Seva / e-Document — Web Developer
+- Worked on a digital document management system.
+- Developed web functionality using PHP, MySQL, HTML, CSS, and Bootstrap.
+- Supported online document submissions, verification, and status tracking.
+
+## 🚀 Featured Projects
+
+### 1. NL-SQL Converter
+An intelligent chatbot that converts natural language questions into SQL queries, allowing users to interact with databases without manually writing SQL.
+
+**Technologies:** Python, FastAPI, React.js, SQL, RAG
+
+**Key Features:**
+- Natural Language to SQL
+- Role-Based Query Access
+- Query Execution
+- Intelligent Database Interaction
+- Result Visualization
+
+### 2. Pantry Expiry Tracker
+A mobile application designed to help users manage pantry items, monitor expiry dates, and reduce food wastage.
+
+**Technologies:** Flutter, Dart, Firebase
+
+**Key Features:**
+- Pantry Management
+- Expiry Date Tracking
+- Expiry Notifications
+- Food Waste Reduction
+- Item Management
+
+### 3. RouteShare — Smart Ride Pooling
+A ride-sharing application that connects passengers and drivers travelling along similar routes.
+
+**Technologies:** Flutter, Node.js, Express.js, MongoDB, Google Maps API
+
+**Key Features:**
+- Passenger and Driver Roles
+- Ride Creation and Joining
+- Route Matching
+- Live Location Tracking
+- Fare Splitting
+
+## 🏆 Achievements & Certifications
+
+- NPTEL Certification in Java.
+- Google Developers Web Volunteer.
+- Selected for Round 2 in Software Hackathon Convergence2k25R with Team Tech Vogue.
+- Completed Java Full Stack Development training from Zensar Technologies.
+- Participated in multiple hackathons and technical activities.
+
+## 🎓 Education
+
+**B.Tech — Computer Science and Engineering**
+
+NK Orchid College
+
+**Diploma — Computer Science**
+
+## 📁 Project Structure
+
+```text
+sayali-portfolio/
+├── public/
+│   ├── certificates/
+│   ├── images/
+│   ├── projects/
+│   └── resume/
+├── src/
+│   ├── data/
+│   ├── services/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── styles.css
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## 💻 Run the Project Locally
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Sayaligithub123/sayali-portfolio.git
+```
+
+### 2. Open the Project Folder
+
+```bash
+cd sayali-portfolio
+```
+
+### 3. Install Dependencies
 
 ```bash
 npm install
+```
+
+### 4. Start the Development Server
+
+```bash
 npm run dev
 ```
 
-Open the local URL printed by Vite (usually http://localhost:5173).
+Open the local URL displayed in your terminal.
 
-Create a production build:
+### 5. Build the Project
 
 ```bash
 npm run build
-npm run preview
 ```
 
-## Customize your content
+## 🚀 Deployment
 
-Most content is centralized in **`src/data/portfolio.js`**.
+This portfolio is deployed using **GitHub Pages** and GitHub Actions.
 
-- `personal`: name, intro, email, GitHub username, LinkedIn, resume path, and photo.
-- `roles`: rotating role labels in the hero.
-- `skillGroups`: categories and technology badges.
-- `projects`: title, category, description, stack, thumbnail, details, screenshots, GIF/video fields, and links.
-- `experience`, `education`, `achievements`: the corresponding sections.
+The deployment workflow automatically builds and publishes the website whenever changes are pushed to the `main` branch.
 
-### Add your profile photo
+Live Website:
 
-Put your image in `public/images/` and set:
+https://Sayaligithub123.github.io/sayali-portfolio/
 
-```js
-photo: "/images/profile.jpg"
-```
+## 📬 Contact
 
-Leave `photo` empty to show the initials placeholder.
+- **GitHub:** https://github.com/Sayaligithub123
+- **LinkedIn:** Add your LinkedIn profile URL here.
+- **Email:** Add your professional email address here.
 
-### Replace demo projects
+---
 
-Edit the objects in `projects` in `src/data/portfolio.js`.
-
-- Replace `title`, `description`, `category`, and `stack`.
-- Replace `image` with a local path such as `/projects/routes hare-cover.png` (remove the space in your actual filename).
-- Replace `github` and `demo` with real URLs.
-- Update `overview`, `problem`, `solution`, and `features`.
-
-All current sample cards are explicitly demo placeholders. Do not leave the demo URLs in your final portfolio.
-
-### Add screenshots, GIFs, and videos
-
-Put media files under `public/projects/`, for example:
-
-- `public/projects/project-cover.png`
-- `public/projects/project-screen-1.png`
-- `public/projects/project-demo.gif`
-- `public/projects/project-walkthrough.mp4`
-
-Then update the project data:
-
-```js
-image: "/projects/project-cover.png",
-screenshots: ["/projects/project-screen-1.png"],
-gif: "/projects/project-demo.gif",
-video: "/projects/project-walkthrough.mp4"
-```
-
-The modal currently displays screenshot paths and a demo-media placeholder. To render your GIF/video directly, add an `<img src={project.gif}>` or `<video controls src={project.video}>` in `ProjectModal` in `src/App.jsx`.
-
-### Connect GitHub
-
-In `src/data/portfolio.js`, set both `githubUsername` and `github` to your real public profile. The GitHub section fetches up to six public repositories from GitHub's unauthenticated public API. API rate limits may apply. Repository star/fork counts are fetched live and are not hard-coded.
-
-### Add your resume
-
-Create `public/resume/` and place your PDF at:
-
-`public/resume/Sayali_Kshirsagar_Resume.pdf`
-
-The path is configured in `personal.resume`. Change it if you use a different filename.
-
-### Update experience, education, and achievements
-
-Edit the matching arrays in `src/data/portfolio.js`. Remove placeholder labels or replace placeholder entries with verified details.
-
-### Contact form
-
-The form uses a `mailto:` link to open the visitor's email application. Set `personal.email` to your real address. For a true in-site form submission, connect a service such as EmailJS or your own backend and update `Contact` in `src/App.jsx`.
-
-## Notes
-
-- The project cards, experience, education, and achievements initially contain demo or editable placeholder content.
-- GitHub repository data is real only after you configure your username and the API request succeeds.
-- Add your real URLs and media before publishing.
-- No backend is required for the portfolio itself.
+⭐ Thank you for visiting my portfolio!
