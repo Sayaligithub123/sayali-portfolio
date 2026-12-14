@@ -9,8 +9,8 @@ export const personal = {
   github: "https://github.com/Sayaligithub123", // TODO: replace
   githubUsername: "Sayaligithub123", // TODO: replace
   linkedin: "https://www.linkedin.com/in/sayali-kshirsagar-2333a5257/", // TODO: replace
-  resume: "/resume/Sayali_Kshirsagar_Resume (5).pdf", // Add your PDF in public/resume/
-  photo: "/images/profile.jpeg/profile.jpeg", // TODO: add your photo path, e.g. "/images/profile.jpg"
+  photo: `${import.meta.env.BASE_URL}images/profile.jpeg`,
+resume: `${import.meta.env.BASE_URL}resume/Sayali_Kshirsagar_Resume (5).pdf`, // TODO: add your photo path, e.g. "/images/profile.jpg"
 };
 
 export const roles = ["Full-Stack Developer", "Software Engineer", "Tech Enthusiast"];
@@ -30,7 +30,7 @@ export const projects = [
     id: 1, number: "01", title: "NL-SQL Converter", category: "LLM/RAG",
     description: "Developed an AI-powered application that converts natural language questions into SQL queries, allowing users to interact with databases without writing SQL manually. It uses RAG (Retrieval-Augmented Generation) to generate context-aware queries and FastAPI for backend processing. The system also implements role-based access control (RBAC) to ensure users can execute only authorized queries. It provides accurate, secure, and easy-to-understand database insights.",
     stack: ["Python", "FastAPI", "React.js", "SQL", "RAG", "LLM"],
-    image: demoMedia, github: "https://github.com/Sayaligithub123/NLSQL-Converter", demo: "#",
+    image: `${import.meta.env.BASE_URL}projects/chat.png`, github: "https://github.com/Sayaligithub123/NLSQL-Converter", demo: "#",
     problem: "Interacting with databases requires knowledge of SQL, making it difficult for non-technical users to retrieve information. Writing complex queries manually is time-consuming and can lead to errors. Additionally, unrestricted database access can create security risks. Therefore, there is a need for an AI-powered system that converts natural language questions into SQL queries while providing accurate results and role-based access control to ensure secure database interaction.",
     solution: "An AI-powered chatbot that allows users to interact with databases using simple English instead of writing SQL queries manually. Users can ask questions in natural language, and the system automatically generates SQL queries, executes them, and displays results in an easy-to-understand format. It also uses RAG for context-aware query generation and role-based access control for secure database access.",
     features: ["Natural Language to SQL Conversion","RAG-Based Query Generation"," Role-Based Access Control (RBAC)","Context-Aware Chatbot","Intelligent Query Execution","Query Validation"],
@@ -187,13 +187,13 @@ export const achievements = [
     tag: "Certification",
     title: "NPTEL Java Certification",
     detail: "Successfully completed the NPTEL Java programming course.",
-    certificate: "/certificates/Screenshot (23).png"
+    certificate: `${import.meta.env.BASE_URL}certificates/Screenshot (23).png`
   },
   {
     tag: "Certification",
     title: "Full-Stack Java Training",
     detail: "Completed Zensar Technologies training in Java Full Stack Development, gaining practical knowledge of Java, frontend technologies, backend development, and database management.",
-    certificate: "/certificates/zensar.jpeg"
+    certificate: `${import.meta.env.BASE_URL}certificates/zensar.jpeg`
   },
  
 ];
